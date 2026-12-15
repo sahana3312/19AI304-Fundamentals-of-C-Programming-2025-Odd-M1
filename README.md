@@ -26,7 +26,26 @@ To build a C program that prints integer, float,character, and string literals o
 ### Step 4: 
    Stop
 # Program:
+```
+#include <stdio.h>
+
+int main()
+{
+    printf("Integer literal: %d, Size: %zu bytes\n", 10, sizeof(10));
+
+    printf("Float literal: %f, Size: %zu bytes\n", 3.14f, sizeof(3.14f));
+
+    printf("Character literal: %c, Size: %zu bytes\n", 'A', sizeof('A'));
+
+    printf("String literal: %s, Size: %zu bytes\n", "Hello C", sizeof("Hello C"));
+
+    return 0;
+}
+```
 # Output:
+<img width="1676" height="922" alt="image" src="https://github.com/user-attachments/assets/04ed37e0-2e19-4a39-8de5-de9a0be0d6e3" />
+
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -57,7 +76,25 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 6:  
   Stop
 # Program:
+```
+#include <stdio.h>
+
+#define PI 3.14159
+
+int main()
+{
+    const int DAYS = 7;
+
+    printf("Macro constant PI = %f\n", PI);
+    printf("Constant variable DAYS = %d\n", DAYS);
+
+    return 0;
+}
+```
 # Output:
+<img width="1511" height="921" alt="image" src="https://github.com/user-attachments/assets/396a565b-3fd0-4c5f-99a0-b18281347011" />
+
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -81,8 +118,29 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 5:    
    Stop
 # Program:
+```
+#include <stdio.h>
+
+int main()
+{
+    int num = 10;
+    float f = 3.14f;
+    double d = 25.6789;
+    char ch = 'A';
+
+    printf("Integer value = %d\n", num);
+    printf("Float value = %f\n", f);
+    printf("Double value = %lf\n", d);
+    printf("Character value = %c\n", ch);
+
+    return 0;
+}
+```
 # Output:
+<img width="1247" height="722" alt="image" src="https://github.com/user-attachments/assets/5c67b384-13ec-4e28-8ded-b7f733ecffc1" />
+
 # Result: 
+The program run successfully.
 
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd
 # IAPR-1- Module 1 - FoC
@@ -120,7 +178,55 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+```
+#include <stdio.h>
+
+int main()
+{
+    int a, b;
+
+    printf("Enter two integers: ");
+    scanf("%d %d", &a, &b);
+
+    printf("\nArithmetic Operations:\n");
+    printf("Addition = %d\n", a + b);
+    printf("Subtraction = %d\n", a - b);
+    printf("Multiplication = %d\n", a * b);
+
+    if (b != 0)
+    {
+        printf("Division = %d\n", a / b);
+        printf("Remainder = %d\n", a % b);
+    }
+    else
+    {
+        printf("Division and remainder are not possible.\n");
+    }
+
+    printf("\nBitwise Operations:\n");
+    printf("AND = %d\n", a & b);
+    printf("OR = %d\n", a | b);
+    printf("XOR = %d\n", a ^ b);
+
+    if (b >= 0 && b < sizeof(int) * 8)
+    {
+        printf("Left Shift = %d\n", a << b);
+        printf("Right Shift = %d\n", a >> b);
+    }
+    else
+    {
+        printf("Invalid shift value.\n");
+    }
+
+    printf("NOT of a = %d\n", ~a);
+    printf("NOT of b = %d\n", ~b);
+
+    return 0;
+}
+```
 # Output:
+<img width="1357" height="777" alt="image" src="https://github.com/user-attachments/assets/8f45927c-b9fb-4ec1-a4f6-cd670cafe061" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -165,7 +271,30 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+```
+#include <stdio.h>
+
+int main()
+{
+    char ch;
+
+    printf("Enter a character: ");
+    scanf("%c", &ch);
+
+    (ch >= '0' && ch <= '9') ?
+        printf("Digit") :
+    ((ch >= 'A' && ch <= 'Z') || (ch >= 'a' && ch <= 'z')) ?
+        ((ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u' ||
+          ch == 'A' || ch == 'E' || ch == 'I' || ch == 'O' || ch == 'U') ?
+            printf("Vowel") : printf("Consonant")) :
+        printf("Special Symbol");
+
+    return 0;
+}
+```
 # Output:
+<img width="1316" height="717" alt="image" src="https://github.com/user-attachments/assets/db744c82-f887-4387-93cb-655f6f2dd491" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
